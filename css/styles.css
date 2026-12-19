@@ -441,6 +441,12 @@ nav{
   gap:20px;
 }
 
+.tier-grid.cols-2{
+  grid-template-columns:repeat(2,1fr);
+  max-width:800px;
+  margin:0 auto;
+}
+
 .tier-card{
   background:var(--card);
   border:1px solid var(--border);
@@ -547,33 +553,6 @@ nav{
 .tier-features li svg{flex-shrink:0;margin-top:3px;color:var(--accent-deep);}
 .tier-features li.included{color:var(--muted);font-style:italic;}
 .tier-features li.included svg{color:var(--teal);}
-
-/* Pricing steps */
-.pricing-steps{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:32px;
-  margin-top:12px;
-}
-
-.pricing-step{text-align:center;}
-
-.pricing-step-num{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  width:36px;height:36px;
-  border-radius:50%;
-  background:var(--accent-soft);
-  color:var(--accent-deep);
-  font-family:'IBM Plex Mono',monospace;
-  font-weight:600;
-  font-size:14px;
-  margin-bottom:14px;
-}
-
-.pricing-step h4{font-size:16px;font-weight:600;margin-bottom:6px;}
-.pricing-step p{color:var(--ink-soft);font-size:14.5px;}
 
 /* About */
 .about{background:var(--bg-alt);}
@@ -722,7 +701,7 @@ footer{
   .auto-grid.cols-3{grid-template-columns:1fr;}
   .tier-grid{grid-template-columns:1fr;}
   .tier-grid.cols-4{grid-template-columns:1fr;}
-  .pricing-steps{grid-template-columns:1fr;gap:28px;}
+  .tier-grid.cols-2{grid-template-columns:1fr;}
 }
 
 @media (max-width:768px){
