@@ -480,7 +480,7 @@ nav{
   padding:6px 14px;
   border-radius:999px;
 }
-.tier-badge.gold{background:var(--gold);}
+.tier-badge.gold{background:var(--gold);color:var(--ink);}
 .tier-badge.muted{background:var(--muted);}
 
 .tier-name{font-size:19px;font-weight:600;margin-bottom:10px;}
@@ -654,7 +654,7 @@ footer{
   flex-wrap:wrap;
 }
 
-.footer-col h4{
+.footer-col h3{
   font-family:'IBM Plex Mono',monospace;
   font-size:12px;
   font-weight:600;
